@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="calculator.css" />
+    <script src="calculator.js" defer></script>
+    <title>Calculator</title>
+  </head>
+  <body>
+    <div class="calculator">
+      <div class="calc-title">JAVASCRIPT CALCULATOR</div>
+      <div class="calc-display">
+        <div class="previous" id="previousDisplay"></div>
+        <div class="current" id="currentDisplay"></div>
+      </div>
+      <div class="buttons">
+        <button class="btn btn-clear" id="clearBtn">C</button>
+        <button class="btn btn-clear" id="backspaceBtn">⌫</button>
+        <button class="btn btn-operation" data-operator="%">%</button>
+        <button class="btn btn-operation" data-operator="/">÷</button>
+        <button class="btn btn-number" data-number="7">7</button>
+        <button class="btn btn-number" data-number="8">8</button>
+        <button class="btn btn-number" data-number="9">9</button>
+        <button class="btn btn-operation" data-operator="*">×</button>
+        <button class="btn btn-number" data-number="4">4</button>
+        <button class="btn btn-number" data-number="5">5</button>
+        <button class="btn btn-number" data-number="6">6</button>
+        <button class="btn btn-operation" data-operator="-">-</button>
+        <button class="btn btn-number" data-number="1">1</button>
+        <button class="btn btn-number" data-number="2">2</button>
+        <button class="btn btn-number" data-number="3">3</button>
+        <button class="btn btn-operation" data-operator="+">+</button>
+        <button class="btn btn-number btn-zero" data-number="0">0</button>
+        <button class="btn btn-number" data-number=".">.</button>
+        <button class="btn btn-equals" id="equalsBtn">=</button>
+      </div>
+    </div>
+  </body>
+</html>
