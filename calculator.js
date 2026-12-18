@@ -25,13 +25,9 @@ function appendNumber(number) {
 
     if (number === "." && currentValue === "") {
         currentValue = "0.";
-    }
-
-    else if (currentValue === "0" && number !== ".") {
+    } else if (currentValue === "0" && number !== ".") {
         currentValue = number;
-    }
-
-    else {
+    } else {
         currentValue += number;
     }
 
@@ -118,18 +114,6 @@ function calculate() {
 }
 
 equalsBtn.addEventListener("click", calculate);
-
-
-// ============================================
-// TODO 6: Handle Edge Cases
-// ============================================
-// 1. Division by zero: show "Error" or "Cannot divide by zero"
-// 2. Very long numbers: limit display to ~12 characters
-// 3. Decimal results: limit to reasonable decimal places (use toFixed or similar)
-// 4. Clear button: reset ALL state variables and display
-// 5. Backspace: remove last character from currentValue
-//
-// Implement the clear and backspace functions:
 
 function clearCalculator() {
     currentValue = "0";
